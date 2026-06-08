@@ -66,9 +66,9 @@
 
 ### Popular Vector Databases
 
-* [Qdrant](https://qdrant.tech/?utm_source=chatgpt.com)
-* [Weaviate](https://weaviate.io/?utm_source=chatgpt.com)
-* [Pinecone](https://www.pinecone.io/?utm_source=chatgpt.com)
+* [Qdrant](https://qdrant.tech/)
+* [Weaviate](https://weaviate.io/)
+* [Pinecone](https://www.pinecone.io/)
 * PostgreSQL + pgvector
 
 ---
