@@ -3,6 +3,10 @@
 ## 1. Introduction to RAG
 
 * What is RAG?
+RAG is a technique that enhances a model’s generation by retrieving the relevant
+information from external memory sources. An external memory source can be an
+internal database, a user’s previous chat sessions, or the internet.
+
 * Why RAG is needed
 * RAG vs Fine-Tuning
 * RAG Architecture Overview
